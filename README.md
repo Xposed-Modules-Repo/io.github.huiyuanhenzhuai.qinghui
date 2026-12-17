@@ -35,3 +35,5 @@
 ## 构建
 
 使用 JDK 17、Android SDK 35 和 LSPosed API 102 编译依赖。测试使用 JDK 21 和 Robolectric 的 Android 37 模拟环境。
+
+作者 酷安：清晨迷雾love
